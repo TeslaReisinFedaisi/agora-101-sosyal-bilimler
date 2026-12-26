@@ -1,5 +1,7 @@
 # Agora 101 — Sıfırdan Uzmanlığa Sosyal Bilimler Ansiklopedisi & Akademisi
 
+🌐 **Canlı Site (Ücretsiz Açık Erişim):** https://teslareisinfedaisi.github.io/agora-101-sosyal-bilimler/
+
 **Agora 101**, sosyal bilimler alanında sıfırdan (`101`) başlayarak ileri düzeye (`201 → 301 → 401`) kadar sistematik biçimde ilerlemeyi sağlayan açık kaynaklı, etkileşimli bir web uygulamasıdır. Üniversite 101 ders kitaplarının omurgasını, ansiklopedik kavram bağlantılarını ve APA 7 kaynakça düzenini tek bir arayüzde birleştirir.
 
 > **Ücretsiz ve Açık Kullanım:** Bu proje **MIT Lisansı** ile tamamen **ücretsiz** ve herkese açık olarak sunulmaktadır. Öğrenciler, öğretmenler, araştırmacılar ve meraklı herkes projeyi ücretsiz olarak kullanabilir, kopyalayabilir, kendi bilgisayarında çalıştırabilir ve geliştirebilir.

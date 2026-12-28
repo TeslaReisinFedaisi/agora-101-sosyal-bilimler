@@ -16,14 +16,16 @@
 
 ---
 
-## Sürüm `v1.0.0` İçerik Envanteri
+## Sürüm `v1.1.0` İçerik ve Özellik Envanteri
 
 * **8 Disiplin (İki Katmanlı Atlas):**
   * *Temel Sosyal Bilimler:* Sosyal Bilimlere Giriş & Yöntem (`SB`), Sosyoloji (`SOS`), Psikoloji (`PSK`), Antropoloji (`ANT`), Tarih (`TAR`), Ekonomi (`EKO`), Siyaset Bilimi (`SİY`)
   * *Uygulamalı ve Çok-Disiplinli Alanlar:* Eğitim Bilimleri (`EĞT`)
 * **25 Ders:** Tüm 8 disiplinde kesintisiz `101 → 201 → 301` sarmal müfredat merdiveni + ortak `SB-401` Disiplinlerarası Sentez dersi.
-* **111 APA 7 Kaynak & 233 Metin İçi Etkileşimli Atıf:** Açık erişimli üniversite 101 kaynakları (OpenStax, CORE Econ, Stanford Encyclopedia of Philosophy), birincil klasik eserler, ders kitapları ve DOI bağlantılı hakemli makaleler.
-* **59 Kavramlı Sözlük** (metin içi tıklanabilir önizleme kartlarıyla) ve **30 Kurucu Düşünür** zaman çizelgesi.
+* **13 Sakin Etkileşimli Kavram Şeması & Mini Simülasyon:** Canlı Arz–Talep grafiği, Braudel'in 3 Zamanlı Okyanusu, Bloom Taksonomisi Piramidi, İktidar Buzdağı, Geçerlilik–Güvenilirlik Hedef Tahtası, Asch Çizgi Deneyi, Kolomb Takası ve Bilişsel Yük çubuğu.
+* **30 Kurucu Düşünür Portresi & Alıntı Kartları:** Wikimedia Commons açık erişimli monokrom portreler, biyografi bağlantıları ve ders içi tek odak alıntı kartları.
+* **İzle · Oku · Dinle Çoklu Ortam Rafı:** Türkçe altyazı seçenekli açık üniversite video dersleri (Yale, Harvard, CrashCourse, TED-Ed — isteğe bağlı sayfa içi oynatıcıyla), ücretsiz 101 kitap bağlantıları ve akademik podcast arşivi.
+* **111 APA 7 Kaynak & 233 Metin İçi Etkileşimli Atıf** + **59 Kavramlı Sözlük**.
 
 ## Öne Çıkan Özellikler
 

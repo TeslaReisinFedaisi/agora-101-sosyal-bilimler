@@ -6,6 +6,10 @@ export const THINKERS = [
     era: 'Klasik Öncü',
     disciplines: ['tarih', 'sosyoloji', 'siyaset'],
     keyIdea: 'Asabiyet & Umran İlmi',
+    quote: 'Geçmişler geleceğe, suyun suya benzemesinden daha çok benzer.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bust_of_Ibn_Khaldun_%28Casbah_of_Bejaia%2C_Algeria%29.jpg/330px-Bust_of_Ibn_Khaldun_%28Casbah_of_Bejaia%2C_Algeria%29.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Ibn_Khaldun',
     summary:
       'Mukaddime eserinde devletlerin yükseliş ve çöküşünü toplumsal dayanışma (asabiyet), ekonomi ve coğrafya ilişkisiyle açıklayarak modern sosyoloji ve tarih felsefesinin öncüsü oldu.',
     keyWork: 'Mukaddime (1377)',
@@ -18,6 +22,10 @@ export const THINKERS = [
     era: 'Erken Modern',
     disciplines: ['siyaset'],
     keyIdea: 'Doğa Durumu & Egemen Sözleşme',
+    quote: 'Kılıçsız sözleşmeler yalnızca boş kelimelerden ibarettir.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Thomas_Hobbes_by_John_Michael_Wright_%28colour%29_%283x4_cropped%29.jpg/330px-Thomas_Hobbes_by_John_Michael_Wright_%28colour%29_%283x4_cropped%29.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Thomas_Hobbes',
     summary:
       'Devletsiz bir doğa durumunun güvensizlik ve çatışma üreteceğini savunarak modern egemenlik ve toplumsal sözleşme kuramının temelini attı.',
     keyWork: 'Leviathan (1651)',
@@ -30,6 +38,10 @@ export const THINKERS = [
     era: 'Aydınlanma',
     disciplines: ['siyaset'],
     keyIdea: 'Doğal Haklar & Sınırlı Anayasal Devlet',
+    quote: 'Yasanın olmadığı yerde özgürlük de yoktur.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg/330px-Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/John_Locke',
     summary:
       'Yaşam, özgürlük ve mülkiyet haklarının devletten önce geldiğini, yönetimin yalnızca yönetilenlerin rızasıyla meşru olduğunu savunarak anayasal liberalizmi kurdu.',
     keyWork: 'Yönetim Üzerine İkinci İnceleme (1689)',
@@ -42,6 +54,10 @@ export const THINKERS = [
     era: 'Aydınlanma',
     disciplines: ['siyaset', 'egitim'],
     keyIdea: 'Halk Egemenliği & Genel İrade',
+    quote: 'İnsan özgür doğar, oysa her yerde zincire vurulmuştur.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg/330px-Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau',
     summary:
       'Özgürlüğün başkalarının keyfine değil, yurttaşların ortaklaşa koyduğu yasalara itaat etmek olduğunu savunarak modern demokratik kuramı derinden etkiledi.',
     keyWork: 'Toplum Sözleşmesi (1762)',
@@ -54,10 +70,14 @@ export const THINKERS = [
     era: 'Aydınlanma',
     disciplines: ['ekonomi', 'giris'],
     keyIdea: 'İşbölümü & Görünmez El',
+    quote: 'Akşam yemeğimizi kasabın, fırıncının iyilikseverliğinden değil, kendi çıkarlarını gözetmelerinden bekleriz.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Adam_Smith_The_Muir_portrait.jpg/330px-Adam_Smith_The_Muir_portrait.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Adam_Smith',
     summary:
       'Modern iktisadın kurucusu. İşbölümünün verimliliği nasıl artırdığını ve piyasa koordinasyonunun merkezi bir planlama olmadan nasıl işleyebileceğini analiz etti.',
     keyWork: 'Ulusların Zenginliği (1776)',
-    relatedArticles: ['ekonomi-101'],
+    relatedArticles: ['ekonomi-101', 'iktisadi-dusunce-tarihi'],
   },
   {
     id: 'auguste-comte',
@@ -66,6 +86,10 @@ export const THINKERS = [
     era: '19. Yüzyıl Kuruluş',
     disciplines: ['sosyoloji', 'giris'],
     keyIdea: 'Pozitivizm & Sosyoloji Terimi',
+    quote: 'Öngörmek için bilmek, yapabilmek için öngörmek.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Auguste_Comte.jpg/330px-Auguste_Comte.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Auguste_Comte',
     summary:
       '“Sosyoloji” adını literatüre kazandırdı; toplumun da doğa bilimleri gibi gözlem ve yasalarla incelenebileceğini savundu.',
     keyWork: 'Pozitif Felsefe Dersleri (1830–1842)',
@@ -78,10 +102,14 @@ export const THINKERS = [
     era: '19. Yüzyıl Kuruluş',
     disciplines: ['sosyoloji', 'ekonomi', 'siyaset', 'tarih'],
     keyIdea: 'Tarihsel Materyalizm & Sınıf Çatışması',
+    quote: 'İnsanlar kendi tarihlerini kendileri yaparlar, ama kendi seçtikleri koşullar altında değil.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png/330px-Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Karl_Marx',
     summary:
       'Toplumsal değişimin motorunu üretim ilişkileri ve sınıf çatışmasında gördü; yabancılaşma ve ideoloji kavramlarıyla sosyal bilimleri derinden etkiledi.',
     keyWork: 'Kapital (1867)',
-    relatedArticles: ['sosyoloji-kuramlari', 'toplumsal-normlar-ve-tabakalasma'],
+    relatedArticles: ['sosyoloji-kuramlari', 'toplumsal-normlar-ve-tabakalasma', 'iktisadi-dusunce-tarihi'],
   },
   {
     id: 'wilhelm-wundt',
@@ -90,6 +118,10 @@ export const THINKERS = [
     era: '19. Yüzyıl Kuruluş',
     disciplines: ['psikoloji'],
     keyIdea: 'İlk Deneysel Psikoloji Laboratuvarı',
+    quote: 'Psikoloji, zihinsel deneyimin yasalarını doğrudan gözlem ve deneyle araştırmalıdır.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Wilhelm_Wundt.jpg/330px-Wilhelm_Wundt.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Wilhelm_Wundt',
     summary:
       '1879’da Leipzig’de ilk psikoloji laboratuvarını kurarak psikolojiyi felsefeden bağımsız deneysel bir bilim dalına dönüştürdü.',
     keyWork: 'Fizyolojik Psikolojinin İlkeleri (1874)',
@@ -102,6 +134,10 @@ export const THINKERS = [
     era: 'Klasik Dönem',
     disciplines: ['sosyoloji', 'giris'],
     keyIdea: 'Sosyal Olgular, Dayanışma & Anomi',
+    quote: 'Toplumsal olguları, dışarıdan gözlemlenebilir şeyler gibi ele alınız.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/%C3%89mile_Durkheim.jpg/330px-%C3%89mile_Durkheim.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/%C3%89mile_Durkheim',
     summary:
       'İntihar gibi son derece bireysel görünen bir olgunun dahi toplumsal bağlarla açıklanabileceğini istatistiksel verilerle göstererek sosyolojinin yöntemini kurdu.',
     keyWork: 'İntihar (1897) & Sosyolojik Yöntemin Kuralları (1895)',
@@ -114,6 +150,10 @@ export const THINKERS = [
     era: 'Klasik Dönem',
     disciplines: ['antropoloji'],
     keyIdea: 'Kültürel Görecelik & Tarihsel Tikellik',
+    quote: 'Uygarlık mutlak bir standart değil, göreceli bir kavramdır; fikirlerimiz ancak kendi bağlamında anlaşılır.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/FranzBoas.jpg/330px-FranzBoas.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Franz_Boas',
     summary:
       'Irkçı ve tek çizgili evrimci kuramları çürüterek her kültürün kendi tarihsel bağlamı içinde incelenmesi gerektiğini ortaya koydu.',
     keyWork: 'İlkel İnsanın Zihni (1911)',
@@ -126,6 +166,10 @@ export const THINKERS = [
     era: 'Klasik Dönem',
     disciplines: ['egitim', 'siyaset'],
     keyIdea: 'Yaşayarak Öğrenme & Demokratik Eğitim',
+    quote: 'Eğitim hayata hazırlık değildir; eğitim bizzat hayatın kendisidir.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/John_Dewey_cph.3a51565.jpg/330px-John_Dewey_cph.3a51565.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/John_Dewey',
     summary:
       'Eğitimi pasif ezber değil, aktif deneyim ve problem çözme süreci olarak tanımladı; okulun demokratik toplumun laboratuvarı olması gerektiğini savundu.',
     keyWork: 'Demokrasi ve Eğitim (1916)',
@@ -138,22 +182,14 @@ export const THINKERS = [
     era: 'Klasik Dönem',
     disciplines: ['sosyoloji', 'siyaset', 'tarih', 'giris'],
     keyIdea: 'Verstehen, Meşru Otorite Tipleri & Bürokrasi',
+    quote: 'İnsan, kendi ördüğü anlam ağlarının içinde asılı duran bir varlıktır.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Max_Weber%2C_1918.jpg/330px-Max_Weber%2C_1918.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Max_Weber',
     summary:
       'Ekonomik etkenlerin yanında kültürel anlamların ve dinin modern kapitalizmin doğuşundaki rolünü inceledi; devlet ve meşruiyet tanımı siyaset biliminin temel taşı oldu.',
     keyWork: 'Protestan Ahlakı ve Kapitalizmin Ruhu (1905)',
     relatedArticles: ['sosyoloji-kuramlari', 'siyaset-bilimi-101', 'bilimsel-yontem-ve-arastirma'],
-  },
-  {
-    id: 'bronislaw-malinowski',
-    name: 'Bronisław Malinowski',
-    years: '1884 – 1942',
-    era: '20. Yüzyıl İlk Yarısı',
-    disciplines: ['antropoloji'],
-    keyIdea: 'Katılımcı Gözlem & Modern Etnografi',
-    summary:
-      'Trobriand Adaları’nda yıllarca yaşayarak saha çalışmasını antropolojinin altın standardı haline getirdi; Kula değiş-tokuş sistemini çözümledi.',
-    keyWork: 'Batı Pasifik’in Argonotları (1922)',
-    relatedArticles: ['antropoloji-101'],
   },
   {
     id: 'john-maynard-keynes',
@@ -162,10 +198,30 @@ export const THINKERS = [
     era: '20. Yüzyıl İlk Yarısı',
     disciplines: ['ekonomi', 'siyaset'],
     keyIdea: 'Toplam Talep & Makroekonomi',
+    quote: 'Uzun vadede hepimiz ölmüş olacağız; ekonomistler fırtına ortasında yalnızca “fırtına geçince deniz durulur” demekle yetinemez.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/John_Maynard_Keynes_%281929%29.jpg/330px-John_Maynard_Keynes_%281929%29.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/John_Maynard_Keynes',
     summary:
       '1929 Büyük Buhranı karşısında piyasaların her zaman kendiliğinden tam istihdama dönemeyeceğini göstererek modern makroekonomiyi kurdu.',
     keyWork: 'İstihdam, Faiz ve Paranın Genel Teorisi (1936)',
-    relatedArticles: ['ekonomi-101'],
+    relatedArticles: ['ekonomi-101', 'makroekonomi-201', 'iktisadi-dusunce-tarihi'],
+  },
+  {
+    id: 'bronislaw-malinowski',
+    name: 'Bronisław Malinowski',
+    years: '1884 – 1942',
+    era: '20. Yüzyıl İlk Yarısı',
+    disciplines: ['antropoloji'],
+    keyIdea: 'Katılımcı Gözlem & Modern Etnografi',
+    quote: 'Etnografın nihai hedefi, yerlinin bakış açısını ve hayata dair kendi vizyonunu kavramaktır.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Bronislawmalinowski.jpg/330px-Bronislawmalinowski.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Bronis%C5%82aw_Malinowski',
+    summary:
+      'Trobriand Adaları’nda yıllarca yaşayarak saha çalışmasını antropolojinin altın standardı haline getirdi; Kula değiş-tokuş sistemini çözümledi.',
+    keyWork: 'Batı Pasifik’in Argonotları (1922)',
+    relatedArticles: ['antropoloji-101', 'akrabalik-rituel-ve-ekonomi'],
   },
   {
     id: 'marc-bloch',
@@ -174,6 +230,10 @@ export const THINKERS = [
     era: '20. Yüzyıl İlk Yarısı',
     disciplines: ['tarih'],
     keyIdea: 'Annales Okulu & Zihniyet Tarihi',
+    quote: 'Tarih, zaman içindeki insanların bilimidir.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Marc_Bloch_%281886%E2%80%931944%29.jpg/330px-Marc_Bloch_%281886%E2%80%931944%29.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Marc_Bloch',
     summary:
       'Tarihi sadece krallar ve savaşlar kronolojisi olmaktan çıkarıp gündelik yaşamı, zihniyetleri ve ekonomik yapıları disiplinlerarası biçimde inceleyen Annales ekolünü kurdu.',
     keyWork: 'Tarih Savunusu (1949)',
@@ -186,6 +246,9 @@ export const THINKERS = [
     era: '20. Yüzyıl İlk Yarısı',
     disciplines: ['egitim', 'psikoloji'],
     keyIdea: 'Yakınsal Gelişim Alanı (ZPD) & Sosyokültürel Öğrenme',
+    quote: 'Bir çocuğun bugün rehberlikle yapabildiği şeyi, yarın tek başına yapabilecektir.',
+    portrait: 'https://upload.wikimedia.org/wikipedia/en/7/7e/Lev_Vygotsky.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Lev_Vygotsky',
     summary:
       'Zihinsel gelişimin tek başına değil, dil ve toplumsal etkileşim aracılığıyla gerçekleştiğini ortaya koyarak modern yapılandırmacı eğitimin temelini attı.',
     keyWork: 'Toplumda Zihin (1978 derleme)',
@@ -198,6 +261,10 @@ export const THINKERS = [
     era: '20. Yüzyıl',
     disciplines: ['psikoloji', 'egitim'],
     keyIdea: 'Bilişsel Gelişim Evreleri & Şemalar',
+    quote: 'Eğitimin temel amacı yalnızca önceki kuşakları tekrarlayan değil, yeni şeyler yapabilen insanlar yetiştirmektir.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Standard_Jean_Piaget.jpg/330px-Standard_Jean_Piaget.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Jean_Piaget',
     summary:
       'Çocukların küçük yetişkinler olmadığını; duyusal-motor aşamadan soyut işlemsel düşünmeye kadar niteliksel olarak farklı bilişsel evrelerden geçtiklerini gösterdi.',
     keyWork: 'Çocukta Zekânın Doğuşu (1936/1952)',
@@ -210,10 +277,30 @@ export const THINKERS = [
     era: '20. Yüzyıl',
     disciplines: ['ekonomi', 'siyaset'],
     keyIdea: 'Bilgi Sorunu & Kendiliğinden Düzen',
+    quote: 'İktisadın tuhaf görevi, insanlara tasarlayabileceklerini sandıkları şey hakkında ne kadar az şey bildiklerini göstermektir.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Friedrich_Hayek_portrait.jpg/330px-Friedrich_Hayek_portrait.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Friedrich_Hayek',
     summary:
       'Toplumda bilginin milyonlarca birey arasında dağınık olduğunu, piyasa fiyatlarının bu dağınık bilgiyi merkezi planlamadan daha etkili koordine ettiğini savundu.',
     keyWork: 'Kölelik Yolu (1944)',
     relatedArticles: ['iktisadi-dusunce-tarihi', 'ideolojiler-ve-kurumlar'],
+  },
+  {
+    id: 'fernand-braudel',
+    name: 'Fernand Braudel',
+    years: '1902 – 1985',
+    era: '20. Yüzyıl',
+    disciplines: ['tarih', 'ekonomi'],
+    keyIdea: 'Üç Zamanlı Tarih & Longue Durée',
+    quote: 'Olaylar tozdur; tarihin derinliğinde yavaş akan coğrafya ve yapılar yatar.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Plaque_Fernand_Braudel%2C_59_rue_Brillat-Savarin%2C_Paris_13.jpg/330px-Plaque_Fernand_Braudel%2C_59_rue_Brillat-Savarin%2C_Paris_13.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Fernand_Braudel',
+    summary:
+      'Tarihsel zamanı coğrafi uzun süre, toplumsal konjonktür ve kısa olay zamanı olmak üzere üç katmana ayırarak modern tarihyazımını dönüştürdü.',
+    keyWork: 'Akdeniz ve Akdeniz Dünyası (1949)',
+    relatedArticles: ['tarihyazimi-ve-annales', 'disiplinlerarasi-sentez'],
   },
   {
     id: 'karl-popper',
@@ -222,6 +309,10 @@ export const THINKERS = [
     era: '20. Yüzyıl',
     disciplines: ['giris', 'siyaset'],
     keyIdea: 'Yanlışlanabilirlik & Açık Toplum',
+    quote: 'Bir kuramı bilimsel yapan şey doğrulanması değil, sınanıp yanlışlanabilmesidir.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Karl_Popper.jpg/330px-Karl_Popper.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Karl_Popper',
     summary:
       'Bilimi doğrulamadan çok yanlışlanabilirlik ölçütüyle tanımladı; eleştirel sınamaya açık bilim ile eleştiriye açık demokratik toplum arasında bağ kurdu.',
     keyWork: 'Bilimsel Araştırmanın Mantığı (1934/1959)',
@@ -234,22 +325,13 @@ export const THINKERS = [
     era: '20. Yüzyıl',
     disciplines: ['psikoloji'],
     keyIdea: 'Psikososyal Gelişim & Kimlik Bunalımı',
+    quote: 'İnsan yaşamı boyunca her evre, yeni bir kimlik ve anlam dengesi kurma fırsatıdır.',
+    portrait: 'https://upload.wikimedia.org/wikipedia/commons/1/19/Erik_Erikson.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Erik_Erikson',
     summary:
       'İnsan gelişiminin çocuklukta bitmediğini, bebeklikten ileri yaşlılığa dek süren sekiz psikososyal evreden oluştuğunu ortaya koydu.',
     keyWork: 'Çocukluk ve Toplum (1950)',
     relatedArticles: ['gelisim-kisilik-ve-kultur'],
-  },
-  {
-    id: 'fernand-braudel',
-    name: 'Fernand Braudel',
-    years: '1902 – 1985',
-    era: '20. Yüzyıl',
-    disciplines: ['tarih', 'ekonomi'],
-    keyIdea: 'Üç Zamanlı Tarih & Longue Durée',
-    summary:
-      'Tarihsel zamanı coğrafi uzun süre, toplumsal konjonktür ve kısa olay zamanı olmak üzere üç katmana ayırarak modern tarihyazımını dönüştürdü.',
-    keyWork: 'Akdeniz ve Akdeniz Dünyası (1949)',
-    relatedArticles: ['tarihyazimi-ve-annales', 'disiplinlerarasi-sentez'],
   },
   {
     id: 'hannah-arendt',
@@ -258,22 +340,14 @@ export const THINKERS = [
     era: '20. Yüzyıl',
     disciplines: ['siyaset', 'tarih'],
     keyIdea: 'Kamusal Alan, Totalitarizm & Kötülüğün Sıradanlığı',
+    quote: 'Düşünmenin rüzgârı bilgi üretmez; iyiyi kötüden, güzeli çirkinden ayırt etme yetisini uyandırır.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Hannah_Arendt_auf_dem_1._Kulturkritikerkongress%2C_Barbara_Niggl_Radloff%2C_FM-2019-1-5-9-16_%28cropped%29.jpg/330px-Hannah_Arendt_auf_dem_1._Kulturkritikerkongress%2C_Barbara_Niggl_Radloff%2C_FM-2019-1-5-9-16_%28cropped%29.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Hannah_Arendt',
     summary:
       'Totaliter rejimlerin doğasını, siyasal eylemi, yurttaşlık alanını ve bürokratik itaatin ahlaki sonuçlarını çözümledi.',
     keyWork: 'Totalitarizmin Kaynakları (1951)',
     relatedArticles: ['siyaset-bilimi-101', 'sosyal-psikoloji'],
-  },
-  {
-    id: 'c-wright-mills',
-    name: 'C. Wright Mills',
-    years: '1916 – 1962',
-    era: '20. Yüzyıl',
-    disciplines: ['sosyoloji', 'siyaset'],
-    keyIdea: 'Sosyolojik İmgelem & İktidar Seçkinleri',
-    summary:
-      'Kişisel biyografi ile büyük toplumsal tarih arasındaki kesişimi kavramayı sosyolojinin temel vaadi olarak tanımladı.',
-    keyWork: 'Toplumbilimsel Düşün (1959)',
-    relatedArticles: ['sosyoloji-101', 'sosyal-bilimler-nedir'],
   },
   {
     id: 'jerome-bruner',
@@ -282,10 +356,29 @@ export const THINKERS = [
     era: '20. Yüzyıl',
     disciplines: ['egitim', 'psikoloji'],
     keyIdea: 'Sarmal Müfredat & Keşfederek Öğrenme',
+    quote: 'Herhangi bir konu, entelektüel dürüstlükle her gelişim aşamasındaki öğrenene etkili biçimde öğretilebilir.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Photo_of_Jerome_S._Bruner_published_in_Technology_Review_%281961%29.jpg/330px-Photo_of_Jerome_S._Bruner_published_in_Technology_Review_%281961%29.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Jerome_Bruner',
     summary:
       'Her konunun dürüst ve sade bir biçimde her aşamada öğretilebileceğini, ardından artan derinlikle yeniden işlenmesi gerektiğini (sarmal müfredat) savundu.',
     keyWork: 'Eğitim Süreci (1960)',
     relatedArticles: ['egitim-bilimleri-101', 'egitim-psikolojisi-ve-olcme'],
+  },
+  {
+    id: 'c-wright-mills',
+    name: 'C. Wright Mills',
+    years: '1916 – 1962',
+    era: '20. Yüzyıl',
+    disciplines: ['sosyoloji', 'siyaset'],
+    keyIdea: 'Sosyolojik İmgelem & İktidar Seçkinleri',
+    quote: 'Sosyolojik imgelem, kişisel biyografi ile toplumsal tarih arasındaki kesişimi kavramamızı sağlar.',
+    portrait: 'https://upload.wikimedia.org/wikipedia/en/5/5a/C._Wright_Mills_%281916%E2%80%931962%29.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/C._Wright_Mills',
+    summary:
+      'Kişisel biyografi ile büyük toplumsal tarih arasındaki kesişimi kavramayı sosyolojinin temel vaadi olarak tanımladı.',
+    keyWork: 'Toplumbilimsel Düşün (1959)',
+    relatedArticles: ['sosyoloji-101', 'sosyal-bilimler-nedir'],
   },
   {
     id: 'paulo-freire',
@@ -294,6 +387,9 @@ export const THINKERS = [
     era: '20. Yüzyıl',
     disciplines: ['egitim', 'sosyoloji', 'siyaset'],
     keyIdea: 'Eleştirel Pedagoji & Bankacı Eğitim Eleştirisi',
+    quote: 'Eğitim dünyayı doğrudan değiştirmez; ama dünyayı değiştirecek insanları değiştirir.',
+    portrait: 'https://upload.wikimedia.org/wikipedia/commons/8/8f/Paulo_Freire_1977_%28cropped%29.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Paulo_Freire',
     summary:
       'Öğrenciyi pasif alıcı gören “bankacı eğitim modelini” eleştirdi; diyalog, eleştirel bilinçlenme ve özgürleştirici öğrenme yaklaşımını geliştirdi.',
     keyWork: 'Ezilenlerin Pedagojisi (1968/1970)',
@@ -306,6 +402,10 @@ export const THINKERS = [
     era: 'Çağdaş',
     disciplines: ['siyaset', 'ekonomi'],
     keyIdea: 'Cehalet Peçesi & Hakkaniyet Olarak Adalet',
+    quote: 'Düşünce sistemlerinin ilk erdemi doğruluk neyse, toplumsal kurumların ilk erdemi de adalettir.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/John_Rawls_%281971_photo_portrait%29.jpg/330px-John_Rawls_%281971_photo_portrait%29.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/John_Rawls',
     summary:
       '20. yüzyıl siyaset felsefesini canlandırdı; toplumsal eşitsizliklerin ancak en dezavantajlıların yararına olduğunda haklı görülebileceğini (fark ilkesi) savundu.',
     keyWork: 'Bir Adalet Teorisi (1971)',
@@ -318,6 +418,10 @@ export const THINKERS = [
     era: 'Çağdaş',
     disciplines: ['giris', 'tarih'],
     keyIdea: 'Paradigma & Bilimsel Devrimler',
+    quote: 'Bilim insanlarının ne gördüğü, yalnızca neye baktıklarına değil, önceki görsel-kavramsal deneyimlerinin onlara neyi görmeyi öğrettiğine de bağlıdır.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Thomas_Kuhn_%281977%29_%28cropped%29.jpg/330px-Thomas_Kuhn_%281977%29_%28cropped%29.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Thomas_Kuhn',
     summary:
       'Bilimin düz bir çizgide birikerek değil, olağan bilim dönemleri ile bunalımlar ve paradigma kaymaları üzerinden ilerlediğini gösterdi.',
     keyWork: 'Bilimsel Devrimlerin Yapısı (1962)',
@@ -330,6 +434,10 @@ export const THINKERS = [
     era: 'Çağdaş',
     disciplines: ['antropoloji', 'giris'],
     keyIdea: 'Yorumlayıcı Antropoloji & Yoğun Betimleme',
+    quote: 'Kültürün analizi yasa arayan deneysel bir bilim değil, anlam arayan yorumlayıcı bir bilimdir.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Photo_of_Clifford_Geertz_on_dust_jacket_of_The_Interpretation_of_Cultures.jpg/330px-Photo_of_Clifford_Geertz_on_dust_jacket_of_The_Interpretation_of_Cultures.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Clifford_Geertz',
     summary:
       'Kültürü insanın kendi ördüğü anlam ağları olarak tanımladı ve antropolojiyi yasa arayan değil anlam arayan yorumlayıcı bir bilim olarak konumlandırdı.',
     keyWork: 'Kültürlerin Yorumlanması (1973)',
@@ -342,10 +450,14 @@ export const THINKERS = [
     era: 'Çağdaş',
     disciplines: ['sosyoloji', 'antropoloji'],
     keyIdea: 'Habitus, Alan & Kültürel Sermaye',
+    quote: 'Beğeni sınıflandırır ve sınıflandıranı da sınıflandırır.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Pierre_Bourdieu_%281%29.jpg/330px-Pierre_Bourdieu_%281%29.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Pierre_Bourdieu',
     summary:
       'Toplumsal eşitsizliklerin yalnızca ekonomiyle değil, eğitim, beğeni ve sembolik iktidar yoluyla nasıl yeniden üretildiğini gösterdi.',
     keyWork: 'Ayrım: Beğeni Yargısının Toplumsal Eleştirisi (1979)',
-    relatedArticles: ['sosyoloji-kuramlari', 'toplumsal-normlar-ve-tabakalasma'],
+    relatedArticles: ['sosyoloji-kuramlari', 'toplumsal-normlar-ve-tabakalasma', 'egitim-sosyolojisi-ve-pedagoji'],
   },
   {
     id: 'daniel-kahneman',
@@ -354,9 +466,15 @@ export const THINKERS = [
     era: 'Çağdaş',
     disciplines: ['psikoloji', 'ekonomi'],
     keyIdea: 'Sistem 1 / Sistem 2 & Davranışsal Ekonomi',
+    quote: 'Hiçbir şey, üzerine düşünürken sandığımız kadar önemli değildir.',
+    portrait:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Daniel_Kahneman_%283283955327%29_%28cropped%29.jpg/330px-Daniel_Kahneman_%283283955327%29_%28cropped%29.jpg',
+    wikiUrl: 'https://en.wikipedia.org/wiki/Daniel_Kahneman',
     summary:
       'İnsanların ekonomik ve gündelik kararlarda her zaman rasyonel olmadığını, bilişsel kestirmelerin yargılarımızı nasıl şekillendirdiğini göstererek Nobel Ekonomi Ödülü aldı.',
     keyWork: 'Hızlı ve Yavaş Düşünme (2011)',
     relatedArticles: ['psikoloji-101', 'ekonomi-101', 'disiplinlerarasi-sentez'],
   },
 ];
+
+export const THINKER_MAP = Object.fromEntries(THINKERS.map((t) => [t.id, t]));

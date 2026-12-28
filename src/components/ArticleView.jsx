@@ -35,6 +35,7 @@ import {
   DISCIPLINE_MAP,
   LEVEL_MAP,
   ARTICLE_MAP,
+  THINKER_MAP,
   REFERENCE_MAP,
   REFERENCE_CATEGORIES,
   getArticlesByDiscipline,
@@ -42,7 +43,11 @@ import {
   getVerticalDeepenTarget,
   getHorizontalNextTarget,
 } from '../content/index.js';
+import { LESSON_THINKER } from '../content/mediaShelf.js';
 import RichText from './RichText.jsx';
+import LessonVisual from './LessonVisual.jsx';
+import ThinkerPortrait from './ThinkerPortrait.jsx';
+import MediaShelf from './MediaShelf.jsx';
 
 function QuizSection({ article, savedScore, onSaveScore, onMarkCompleted }) {
   const [answers, setAnswers] = useState({});
@@ -288,6 +293,7 @@ export default function ArticleView({
   const levelInfo = LEVEL_MAP[article.level];
   const isCompleted = completed.includes(article.id);
   const isBookmarked = bookmarks.includes(article.id);
+  const featuredThinker = THINKER_MAP[LESSON_THINKER[article.id]] || null;
 
   const prevLesson = getPrevInGuidedPath(article.id);
   const verticalDeepen = getVerticalDeepenTarget(article.id);
@@ -548,37 +554,76 @@ export default function ArticleView({
               )}
             </header>
 
-            {/* Continuous, Uninterrupted Article Sections */}
+            {/* Continuous, Uninterrupted Article Sections + 1 Calm Interactive Diagram after Section 1 */}
             <div className="article-flow">
               {article.layers.map((section, idx) => (
-                <section
-                  key={section.level}
-                  id={`bolum-${idx + 1}`}
-                  className="article-section"
-                >
-                  <h2 className="section-heading">
-                    <span className="section-num">{idx + 1}.</span>
-                    <span>{section.title}</span>
-                  </h2>
+                <React.Fragment key={section.level}>
+                  <section id={`bolum-${idx + 1}`} className="article-section">
+                    <h2 className="section-heading">
+                      <span className="section-num">{idx + 1}.</span>
+                      <span>{section.title}</span>
+                    </h2>
 
-                  <RichText text={section.body} onOpenArticle={onOpenArticle} />
+                    <RichText text={section.body} onOpenArticle={onOpenArticle} />
 
-                  {section.keyPoints?.length > 0 && (
-                    <div className="key-points-box">
-                      <div className="kp-head">
-                        <Sparkles size={14} />
-                        <span>Bölüm Özeti</span>
+                    {section.keyPoints?.length > 0 && (
+                      <div className="key-points-box">
+                        <div className="kp-head">
+                          <Sparkles size={14} />
+                          <span>Bölüm Özeti</span>
+                        </div>
+                        <ul>
+                          {section.keyPoints.map((kp, kpIdx) => (
+                            <li key={kpIdx}>{kp}</li>
+                          ))}
+                        </ul>
                       </div>
-                      <ul>
-                        {section.keyPoints.map((kp, kpIdx) => (
-                          <li key={kpIdx}>{kp}</li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
-                </section>
+                    )}
+                  </section>
+
+                  {idx === 0 && <LessonVisual articleId={article.id} />}
+                </React.Fragment>
               ))}
             </div>
+
+            {/* Single Calm Thinker Portrait & Quote Card */}
+            {featuredThinker && (
+              <aside className="lesson-thinker-card" aria-label={`Kilit düşünür: ${featuredThinker.name}`}>
+                <ThinkerPortrait thinker={featuredThinker} size="sm" />
+                <div className="ltc-body">
+                  <div className="ltc-head">
+                    <strong>{featuredThinker.name}</strong>
+                    <span className="ltc-years">{featuredThinker.years}</span>
+                    <span className="ltc-idea">· {featuredThinker.keyIdea}</span>
+                  </div>
+                  {featuredThinker.quote && (
+                    <blockquote className="ltc-quote">“{featuredThinker.quote}”</blockquote>
+                  )}
+                  <div className="ltc-foot">
+                    <span>Başyapıt: <em>{featuredThinker.keyWork}</em></span>
+                    <div className="ltc-links">
+                      <button
+                        type="button"
+                        className="ltc-link"
+                        onClick={() => onNavigate?.('thinkers')}
+                      >
+                        Düşünürler Zaman Çizelgesi
+                      </button>
+                      {featuredThinker.wikiUrl && (
+                        <a
+                          href={featuredThinker.wikiUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="ltc-link"
+                        >
+                          Biyografi <ExternalLink size={11} />
+                        </a>
+                      )}
+                    </div>
+                  </div>
+                </div>
+              </aside>
+            )}
 
             {/* Daily Life Box */}
             {article.dailyLifeBox && (
@@ -630,6 +675,9 @@ export default function ArticleView({
               onSaveScore={onSaveQuizScore}
               onMarkCompleted={onMarkCompleted}
             />
+
+            {/* Calm Watch · Read · Listen Media Shelf */}
+            <MediaShelf article={article} />
 
             {/* Academic Bibliography & Provenance */}
             <AcademicReferencesSection article={article} />
@@ -801,6 +849,9 @@ export default function ArticleView({
                       <a href="#pekiştirme-testi">Pekiştirme Testi</a>
                     </li>
                   )}
+                  <li>
+                    <a href="#medya-rafi">İzle · Oku · Dinle</a>
+                  </li>
                   {article.citations?.length > 0 && (
                     <li>
                       <a href="#akademik-kaynakca">

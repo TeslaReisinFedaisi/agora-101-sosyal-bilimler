@@ -6,7 +6,7 @@ import {
   LEVEL_MAP,
 } from './disciplines.js';
 import { GLOSSARY, GLOSSARY_MAP } from './glossary.js';
-import { THINKERS } from './thinkers.js';
+import { THINKERS, THINKER_MAP } from './thinkers.js';
 import { REFERENCES, REFERENCE_MAP, REFERENCE_CATEGORIES } from './references.js';
 
 // src/content/articles/ altındaki tüm .js madde dosyalarını otomatik yükler.
@@ -131,6 +131,7 @@ export {
   GLOSSARY,
   GLOSSARY_MAP,
   THINKERS,
+  THINKER_MAP,
   REFERENCES,
   REFERENCE_MAP,
   REFERENCE_CATEGORIES,

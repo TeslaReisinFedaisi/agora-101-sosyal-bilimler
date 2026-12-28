@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { BookOpen, ArrowRight } from 'lucide-react';
+import { BookOpen, ArrowRight, ExternalLink } from 'lucide-react';
 import { THINKERS, DISCIPLINES, DISCIPLINE_MAP, ARTICLE_MAP } from '../content/index.js';
+import ThinkerPortrait from './ThinkerPortrait.jsx';
 
 export default function ThinkersView({ onOpenArticle }) {
   const [selectedDisc, setSelectedDisc] = useState('all');
@@ -16,8 +17,9 @@ export default function ThinkersView({ onOpenArticle }) {
         <span className="page-eyebrow">Kronolojik Fikir Tarihi</span>
         <h1>Sosyal Bilimlerin Kurucu Düşünürleri</h1>
         <p>
-          İbn Haldun’dan Daniel Kahneman’a; sosyal bilimleri şekillendiren düşünürleri, temel
-          kavramlarını, başyapıtlarını ve ilgili dersleri kronolojik sırada inceleyin.
+          İbn Haldun’dan Daniel Kahneman’a; sosyal bilimleri şekillendiren 30 kurucu düşünürü
+          portreleri, temel kavramları, özlü sözleri ve ilgili derslerle kronolojik sırada
+          inceleyin.
         </p>
 
         <div className="filter-bar">
@@ -46,8 +48,11 @@ export default function ThinkersView({ onOpenArticle }) {
         {filtered.map((t) => (
           <article key={t.id} className="thinker-card">
             <div className="thinker-year-col">
-              <span className="thinker-years">{t.years}</span>
-              <span className="thinker-era">{t.era}</span>
+              <ThinkerPortrait thinker={t} size="md" />
+              <div className="thinker-date-meta">
+                <span className="thinker-years">{t.years}</span>
+                <span className="thinker-era">{t.era}</span>
+              </div>
             </div>
 
             <div className="thinker-body">
@@ -77,6 +82,8 @@ export default function ThinkersView({ onOpenArticle }) {
                 </div>
               </div>
 
+              {t.quote && <blockquote className="thinker-quote">“{t.quote}”</blockquote>}
+
               <p className="thinker-summary">{t.summary}</p>
 
               <div className="thinker-foot">
@@ -84,6 +91,18 @@ export default function ThinkersView({ onOpenArticle }) {
                   <BookOpen size={14} /> Başyapıt: <em>{t.keyWork}</em>
                 </span>
                 <div className="thinker-links">
+                  {t.wikiUrl && (
+                    <a
+                      href={t.wikiUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mini-link-btn ext"
+                      title="Wikipedia biyografisini aç"
+                    >
+                      <span>Biyografi</span>
+                      <ExternalLink size={11} />
+                    </a>
+                  )}
                   {t.relatedArticles.map((aid) => {
                     const art = ARTICLE_MAP[aid];
                     if (!art) return null;
@@ -105,6 +124,10 @@ export default function ThinkersView({ onOpenArticle }) {
           </article>
         ))}
       </div>
+
+      <p className="portrait-credit-note">
+        Portre görselleri Wikimedia Commons ve Wikipedia açık erişim arşivlerinden derlenmiştir.
+      </p>
     </div>
   );
 }
